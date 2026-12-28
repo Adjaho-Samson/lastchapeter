@@ -2,6 +2,7 @@ import { Component, useMemo, useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import ParticleField from './ParticleField';
+import MemoryFragments3D from './MemoryFragments3D';
 import Portal3D from './Portal3D';
 
 function CameraRig({ sceneId, reducedMotion }) {
